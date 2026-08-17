@@ -60,10 +60,3 @@ UltimateNetGuard/
 └── README.md
 ```
 
-## License
-
-MIT License — See LICENSE file
-
-## Credits
-
-Inspired by [Ultimate-NetGuard-AIO](https://github.com/alisakkaf/Ultimate-NetGuard-AIO) by Ali Sakkaf
