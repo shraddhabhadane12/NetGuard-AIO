@@ -1,0 +1,39 @@
+# Build output
+release/
+debug/
+*.exe
+*.o
+*.obj
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+
+# Qt generated files
+ui_*.h
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+*.moc
+
+# IDE files
+.vscode/
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.vcxproj.user
+.qtcreator/
+
+# Object files
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# Logs and temp
+*.log
+*.tmp
+*.bak

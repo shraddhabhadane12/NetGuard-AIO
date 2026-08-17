@@ -1,0 +1,22 @@
+IDI_ICON1 ICON "icons/app.ico"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,2,0,0
+ PRODUCTVERSION 1,2,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Ultimate NetGuard AIO"
+      VALUE "FileVersion", "1.2.0.0"
+      VALUE "ProductName", "Ultimate NetGuard AIO"
+      VALUE "ProductVersion", "1.2.0.0"
+      VALUE "LegalCopyright", "Copyright 2026"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
